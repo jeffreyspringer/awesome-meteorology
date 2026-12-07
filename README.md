@@ -31,6 +31,7 @@ Whether you are a seasoned atmospheric scientist, a student learning synoptic me
 * [NOAA SciJinks](https://scijinks.gov/) - Aimed at a younger or truly beginner audience, explaining weather and Earth science concepts with engaging interactive tools.
 * [The GLOBE Program](https://www.globe.gov/) - An international science and education program that lets the public actively participate in atmospheric data collection.
 * [MIT Aviation Meteorology Lecture](https://www.youtube.com/watch?v=1) - A phenomenal one-hour lecture from MIT's Private Pilot Ground School covering weather theory, hazards, and turbulence.
+* [Sunset Predictions](https://sunsetpredictions.com/) - A free 0–100 score for how colourful tonight's sunset will be anywhere, built from low/mid/high cloud cover toward the sunset direction, humidity and haze, with golden hour times and a 7-day outlook.
 
 ## Forecasting & Prediction Platforms
 
