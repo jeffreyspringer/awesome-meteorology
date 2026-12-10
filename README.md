@@ -40,6 +40,9 @@ Whether you are a seasoned atmospheric scientist, a student learning synoptic me
 * [Meteologix (Weather.us)](https://weather.us/model-charts) - Features high-resolution European models (Swiss HD, ICON-D2) and massive archives of global weather parameters.
 * [WxCharts](https://www.wxcharts.com/) - A very clean, European-developed interface for viewing major global models including the ECMWF, GFS, UKMO, and ICON.
 
+### Consumer Forecast Websites
+* [AnyWeather](https://anyweathers.org/) - A free browser-based weather site with current conditions, hourly and daily city forecasts, air quality information, and maps.
+
 ### Interactive Global Visualization Maps
 * [Windy.com](https://www.windy.com/) - An incredibly smooth, interactive global map for visualizing wind, temperature, waves, and CAPE using ECMWF, GFS, and ICON data.
 * [Ventusky](https://www.ventusky.com/) - A highly visual, interactive web-based map developed in the Czech Republic, excellent for visualizing complex meteorological data and wind streams.
